@@ -1,7 +1,8 @@
 {
-  "latestVersionCode": 30402,
-  "latestVersionName": "3.4.2",
+  "version": "3.4.2",
+  "versionCode": 30402,
+  "buildTime": 1798163326853,
   "forceUpdate": true,
-  "apkUrl": "https://github.com/msal209m-crypto/qaryati-updates/releases/download/v3.4.2/Qaryati-v3.4.2.apk",
-  "message": "يتوفر تحديث جديد لتطبيق قريتي."
+  "downloadUrl": "https://github.com/msal209m-crypto/qaryati-updates/releases/download/v3.4.2/Qaryati-v3.4.2.apk",
+  "description": "يتوفر تحديث جديد لتطبيق قريتي يتضمن إصلاح اعتماد التجار وتحسين لوحة المطور."
 }
